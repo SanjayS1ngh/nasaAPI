@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #000;
+    color: white;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#search-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+#search-input {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: white;
+    color: black;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #ddd;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+#current-image-container {
+    background: #111;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+#current-image-container img {
+    width: 100%;
+    max-height: 600px;
+    object-fit: contain;
+    margin: 20px 0;
+}
+
+#current-image-container h2 {
+    margin-bottom: 15px;
+}
+
+#current-image-container p {
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.history-container {
+    background: #111;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.history-container h2 {
+    margin-bottom: 15px;
+}
+
+#search-history {
+    list-style: none;
+}
+
+#search-history li {
+    padding: 12px;
+    margin: 8px 0;
+    background: #222;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#search-history li:hover {
+    background: #333;
+}
